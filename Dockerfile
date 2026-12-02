@@ -1,4 +1,4 @@
-FROM node:26-slim AS base
+FROM node:26.14.0-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS base
 LABEL org.opencontainers.image.source="https://github.com/docmost/docmost"
 
 RUN npm install -g pnpm@11.28.2
